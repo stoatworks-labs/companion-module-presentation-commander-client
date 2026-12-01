@@ -24,12 +24,12 @@ API. This one is for the Client Node on the presentation laptop.
 
 ## Download
 
-**[v1.1.3](https://github.com/stoatworks-labs/companion-module-presentation-commander-client/releases/tag/v1.1.3)**
+**[v1.1.4](https://github.com/stoatworks-labs/companion-module-presentation-commander-client/releases/tag/v1.1.4)**
 
 This release contains:
 
-- [`companion-module-presentation-commander-client-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-presentation-commander-client/releases/latest/download/companion-module-presentation-commander-client-pkg.tgz) — npm package, 54 KB
-- [`presentation-commander-client-1.1.3.tgz`](https://github.com/stoatworks-labs/companion-module-presentation-commander-client/releases/download/v1.1.3/presentation-commander-client-1.1.3.tgz) — npm package, 54 KB
+- [`companion-module-presentation-commander-client-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-presentation-commander-client/releases/latest/download/companion-module-presentation-commander-client-pkg.tgz) — npm package, 55 KB
+- [`presentation-commander-client-1.1.4.tgz`](https://github.com/stoatworks-labs/companion-module-presentation-commander-client/releases/download/v1.1.4/presentation-commander-client-1.1.4.tgz) — npm package, 55 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-presentation-commander-client/releases](https://github.com/stoatworks-labs/companion-module-presentation-commander-client/releases).
 
