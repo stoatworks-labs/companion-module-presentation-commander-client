@@ -129,6 +129,14 @@ npm run package  # builds a distributable module package
 
 ## What changed
 
+### 1.1.4
+
+**Plain host and port fields.** The connection's host is now a plain text field and its
+port a number field (1 to 65535), instead of `Regex.HOSTNAME`/`Regex.IP` and `Regex.PORT`,
+which `@companion-module/base` 2.2 deprecated. An upgrade script converts a port saved as
+text, so existing connections carry on as they were. Dependencies: minimatch 11.0.3 by
+override (GHSA-g3hv-75wg-m249), plus routine updates.
+
 ### 1.1.3
 
 **Installed from the release package, the module crashed on load.** Companion showed
