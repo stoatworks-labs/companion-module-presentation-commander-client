@@ -129,6 +129,11 @@ npm run package  # builds a distributable module package
 
 ## What changed
 
+### 1.1.5
+
+Dependencies: `ws` 8.23.4 by override, which clears its open high-severity
+advisory, plus routine updates.
+
 ### 1.1.4
 
 **Plain host and port fields.** The connection's host is now a plain text field and its
